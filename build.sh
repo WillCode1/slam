@@ -38,12 +38,14 @@ fi
 if [ ${ROS_VERSION} = ${VERSION_ROS1} ]; then
     cp -f fast_lio_sam/package_ROS1.xml fast_lio_sam/package.xml
     cp -f fastlio_localization/package_ROS1.xml fastlio_localization/package.xml
+    touch superlio_localization/CATKIN_IGNORE
     touch robot_pose_ekf/CATKIN_IGNORE
     cp -f slam_interfaces/package_ROS1.xml slam_interfaces/package.xml
     cp -f slam_service/package_ROS1.xml slam_service/package.xml
 elif [ ${ROS_VERSION} = ${VERSION_ROS2} ]; then
     cp -f fast_lio_sam/package_ROS2.xml fast_lio_sam/package.xml
     cp -f fastlio_localization/package_ROS2.xml fastlio_localization/package.xml
+    rm superlio_localization/CATKIN_IGNORE
     rm robot_pose_ekf/CATKIN_IGNORE
     cp -f slam_interfaces/package_ROS2.xml slam_interfaces/package.xml
     cp -f slam_service/package_ROS2.xml slam_service/package.xml

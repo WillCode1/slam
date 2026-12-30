@@ -6,6 +6,10 @@
 	path = fastlio_localization
 	url = git@github.com:WillCode1/fastlio_localization.git
 	branch = master
+[submodule "superlio_localization"]
+	path = superlio_localization
+	url = git@github.com:WillCode1/superlio_localization.git
+	branch = master
 [submodule "robot_pose_ekf"]
 	path = robot_pose_ekf
 	url = git@github.com:WillCode1/robot_pose_ekf.git
